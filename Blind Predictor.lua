@@ -8,11 +8,11 @@ local PG = LP:WaitForChild("PlayerGui")
 
 pcall(function()
 	for _, g in ipairs(PG:GetChildren()) do
-		if g.Name == "BlindPredictor" then g:Destroy() end
+		if g.Name == "AetherPredictor" then g:Destroy() end
 	end
 	if gethui then
 		for _, g in ipairs(gethui():GetChildren()) do
-			if g.Name == "BlindPredictor" then g:Destroy() end
+			if g.Name == "AetherPredictor" then g:Destroy() end
 		end
 	end
 end)
@@ -135,7 +135,7 @@ local bannerStroke = stroke(banner, theme.stroke, 1.4, 0.15)
 local bannerLab = Instance.new("TextLabel")
 bannerLab.Size = UDim2.new(1, 0, 1, 0)
 bannerLab.BackgroundTransparency = 1
-bannerLab.Text = "BEST PREDICTOR  ·  .gg/blindhub"
+bannerLab.Text = "BEST PREDICTOR  ·  discord.gg/JdYkSAqYGt"
 bannerLab.Font = Enum.Font.GothamBlack
 bannerLab.TextSize = 13
 bannerLab.TextColor3 = theme.text
