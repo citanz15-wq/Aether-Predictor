@@ -222,7 +222,7 @@ local openBtn = Instance.new("TextButton")
 openBtn.Size = UDim2.fromOffset(130, 30)
 openBtn.Position = UDim2.new(1, -146, 0, 14)
 openBtn.BackgroundColor3 = theme.card
-openBtn.Text = "BLIND PREDICTOR"
+openBtn.Text = "AETHER PREDICTOR"
 openBtn.Font = Enum.Font.GothamBlack
 openBtn.TextSize = 11
 openBtn.TextColor3 = theme.text
@@ -884,4 +884,4 @@ task.spawn(function()
 	end
 end)
 
-print("[Blind Predictor] VOID NEON ready")
+print("[Aether Predictor] VOID NEON ready")
